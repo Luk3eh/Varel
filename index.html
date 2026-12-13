@@ -1,419 +1,449 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Crônicas de Varel — Compêndio do Mestre</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cinzel+Decorative:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<style>
-:root, [data-theme="azul"]{
-  --void:#0A1220;
-  --void-2:#0F1B2E;
-  --panel:#132540;
-  --parchment:#E8E1CB;
-  --parchment-dim:#9FB0CF;
-  --parchment-faint:#67759A;
-  --brass:#B08D3E;
-  --brass-bright:#E7C877;
-  --accent:#2F5FA8;
-  --accent-bright:#5C8FE0;
-  --line: rgba(176,141,62,0.25);
-  --shadow: 0 12px 34px rgba(0,0,0,0.5);
-  --glow1: rgba(47,95,168,0.22);
-  --glow2: rgba(176,141,62,0.12);
-  --accent-wash: rgba(47,95,168,0.10);
-  --accent-wash-strong: rgba(47,95,168,0.20);
-  --hero-shadow: rgba(47,95,168,0.45);
-  --display: 'Cinzel', serif;
-  --display-deco: 'Cinzel Decorative', serif;
-  --body: 'EB Garamond', serif;
-}
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Crônicas de Varel — história, regras, raças, classes e fichas no Grimório Digital."><title>Varel — Crônicas do Reino</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+:root{color-scheme:dark;--bg:#111019;--side:#17151f;--panel:#1b1924;--border:#3c354c;--muted:#aba4ba;--text:#f3effd;--violet:#ad83ed;--gold:#e5c58f;--purple:#7245b6;--serif:Cinzel,Georgia,serif;--sans:Inter,system-ui,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#251b36 0%,var(--bg) 45%);color:var(--text);font:15px/1.65 var(--sans);min-height:100vh}a{color:inherit;text-decoration:none}button,input{font:inherit}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--violet);outline-offset:4px}button{cursor:pointer;color:inherit}.shell{display:grid;grid-template-columns:226px minmax(0,1fr);min-height:100vh}.sidebar{height:100vh;position:sticky;top:0;display:flex;flex-direction:column;gap:20px;padding:29px 14px;background:linear-gradient(155deg,#1d1829,#14121b 65%,#191423);border-right:1px solid var(--border)}.brand{text-align:center;display:block;line-height:1.3}.brand strong{display:block;font:600 25px var(--serif);letter-spacing:4px;color:#f0e2ff}.brand small{font-size:10px;letter-spacing:2px;color:var(--muted)}.brand-mark{font:44px Georgia;color:var(--gold);display:block;margin:0 auto 6px}.nav-label{font-size:10px;letter-spacing:2px;color:var(--muted);margin:12px 10px 6px}.nav{display:grid;gap:4px}.nav a{display:flex;gap:12px;align-items:center;padding:10px 10px;border-radius:7px;border:1px solid transparent;color:#c4b9d3}.nav a span{width:22px;text-align:center;color:var(--violet);font-size:19px}.nav a:hover,.nav a.active{border-color:#8a64b3;background:linear-gradient(100deg,#4a306c,#30203e);color:#fff}.side-footer{margin-top:auto;color:var(--muted);font-size:12px;border-top:1px solid var(--border);padding:12px 8px}.side-footer b{color:var(--gold);font-family:var(--serif)}main{min-width:0}.top{height:73px;padding:0 26px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);background:#16131dbb;gap:12px}.breadcrumbs{color:var(--muted);font-size:13px}.breadcrumbs b{color:var(--text)}.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:10px 15px;border:1px solid var(--border);border-radius:7px;font-weight:600;font-size:13px;background:#251d32;white-space:nowrap}.btn:hover{border-color:#a585d0;background:#38264f}.primary{background:linear-gradient(135deg,#674099,#432763);border-color:#ad8bdd;box-shadow:inset 0 0 12px #ad83ed22}.primary:hover{background:#8056b7}.wrap{max-width:1450px;padding:24px 26px 45px;margin:auto}.hero{display:grid;grid-template-columns:1fr 260px;gap:30px;position:relative;overflow:hidden;padding:40px;border:1px solid #67507b;border-radius:12px;background:radial-gradient(ellipse at 83% 48%,#60447b55,transparent 55%),linear-gradient(115deg,#21182e,#16131e);min-height:316px}.hero::after{content:'';position:absolute;inset:12px;border:1px solid #b88bd018;border-radius:7px;pointer-events:none}.hero-copy{align-self:center;position:relative;z-index:1}.eyebrow{margin:0 0 8px;font-size:11px;font-weight:700;letter-spacing:2px;color:var(--gold);text-transform:uppercase}.hero h1{font:600 clamp(34px,5vw,62px)/1.08 var(--serif);letter-spacing:1px;margin:0}.hero h1 span{display:block;color:var(--gold);font-size:.47em;margin-top:10px;letter-spacing:3px}.hero .intro{max-width:680px;color:#d2c7df;margin:18px 0 22px}.hero-cta{display:flex;flex-wrap:wrap;gap:10px}.sigil{align-self:center;justify-self:center;width:min(100%,230px);aspect-ratio:1;display:grid;place-items:center;position:relative;color:#e5c58f;filter:drop-shadow(0 0 22px #c29fff65)}.sigil svg{width:100%;height:100%;overflow:visible}.sigil .star{position:absolute;font-size:26px;color:#dabaee;top:4%;right:3%}.sigil .caption{position:absolute;bottom:-20px;letter-spacing:3px;font-size:10px;color:#cab8e5}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:15px}.stat{background:var(--panel);border:1px solid var(--border);border-radius:8px;padding:14px 18px}.stat strong{display:block;color:var(--gold);font:600 23px var(--serif)}.stat span{font-size:12px;color:var(--muted)}section{margin-top:30px}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-bottom:14px}.section-head h2{font:600 24px var(--serif);margin:0;color:#f2e6ff}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}.panel{border:1px solid var(--border);border-radius:10px;background:linear-gradient(125deg,#231c30,#1b1924);padding:20px}.lore-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:14px}.lore-grid h3,.rule h3{font:600 19px var(--serif);margin:0 0 9px;color:var(--gold)}.lore-grid p{margin:0;color:#d7cce3}.timeline{display:grid;gap:8px}.timeline article{display:flex;gap:10px;border-bottom:1px solid #3c354c;padding:5px 0 10px}.timeline article:last-child{border:0;padding-bottom:0}.timeline em{color:var(--gold);font-style:normal}.timeline b{display:block;color:var(--text);font-size:13px}.timeline small{color:var(--muted)}.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.rule{min-height:145px}.rule .number{font:600 24px var(--serif);color:var(--violet);display:block;line-height:1.2;margin-bottom:10px}.rule p{font-size:13px;color:#cec4db;margin:8px 0 0}.rule h3{font-size:15px;color:var(--text)}.search{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#181420;border:1px solid var(--border);border-radius:7px;margin-bottom:13px}.search input{width:100%;border:0;background:transparent;color:var(--text);outline:none}.search span{color:var(--violet)}.race-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}.race{background:var(--panel);border:1px solid var(--border);border-radius:9px;overflow:hidden;transition:border-color .15s,transform .15s}.race:hover{transform:translateY(-2px);border-color:#8063a3}.race[hidden]{display:none}.race-image{height:132px;position:relative;overflow:hidden;background:radial-gradient(circle,#554070,#231b32 70%);display:grid;place-items:center}.race-image img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:center 30%;z-index:1}.race-image .rune{font-size:48px;color:#c2a0e5}.race-body{padding:14px}.race-body h3{font:600 18px var(--serif);margin:1px 0 8px}.race-body .race-role{font-size:10px;text-transform:uppercase;color:var(--gold);letter-spacing:.8px;margin:0}.race-body p{color:#c4b9d2;font-size:12px;margin:0;line-height:1.55}.count{color:var(--muted);font-size:12px;margin:0 0 9px}.class-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}.class-card{border:1px solid var(--border);background:#211c2b;border-radius:7px;padding:12px}.class-card b{display:block;color:#eadcf9;font:500 15px var(--serif)}.class-card span{font-size:12px;color:var(--muted)}.bottom{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:26px;background:radial-gradient(ellipse at 94% 0%,#68459355,transparent 60%),linear-gradient(110deg,#241a33,#1b1924);border:1px solid #67507b;border-radius:10px}.bottom h2{font:600 22px var(--serif);margin:0;color:var(--gold)}.bottom p{margin:4px 0 0;color:var(--muted);font-size:13px}.footer{text-align:center;font-size:11px;letter-spacing:1.5px;color:var(--muted);padding:30px 0 0}.mobile{display:none}.skip{position:absolute;top:-100px;left:12px;padding:8px;background:#fff;color:#111;z-index:10}.skip:focus{top:5px}
+@media(max-width:1000px){.hero{grid-template-columns:1fr 170px;padding:28px}.stats{grid-template-columns:repeat(2,1fr)}.rules{grid-template-columns:repeat(2,1fr)}.lore-grid{grid-template-columns:1fr}.race-grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}}@media(max-width:700px){.shell{display:block}.sidebar{display:none;height:auto;position:static;padding:12px}.sidebar.open{display:flex}.brand strong{font-size:20px}.brand-mark{font-size:32px}.side-footer{display:none}.mobile{display:inline-flex}.top{height:auto;min-height:60px;padding:10px 13px;flex-wrap:wrap}.top .btn{font-size:12px}.wrap{padding:14px 12px 25px}.hero{grid-template-columns:1fr;padding:24px;min-height:0}.sigil{display:none}.hero h1{font-size:41px}.hero-cta{align-items:stretch}.hero-cta a{flex:1}.stats{gap:7px}.stat{padding:10px 12px}.rules{grid-template-columns:1fr 1fr;gap:8px}.rule{padding:13px;min-height:0}.section-head{align-items:flex-start;flex-wrap:wrap}.section-head h2{font-size:20px}.race-grid{grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:8px}.race-image{height:110px}.race-body{padding:10px}.bottom{align-items:stretch;flex-direction:column}.class-grid{grid-template-columns:repeat(auto-fill,minmax(135px,1fr))}}@media(max-width:390px){.rules{grid-template-columns:1fr}.hero h1{font-size:32px}.race-grid{grid-template-columns:1fr}.race-image{height:145px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 
-[data-theme="branco"]{
-  --void:#F7F1E3;
-  --void-2:#EFE6CF;
-  --panel:#FFFDF6;
-  --parchment:#2B2013;
-  --parchment-dim:#5B4A30;
-  --parchment-faint:#8A7A5C;
-  --brass:#9C7A2E;
-  --brass-bright:#C9A227;
-  --accent:#A8763A;
-  --accent-bright:#C89B4A;
-  --line: rgba(156,122,46,0.32);
-  --shadow: 0 10px 26px rgba(120,95,40,0.14);
-  --glow1: rgba(201,162,39,0.14);
-  --glow2: rgba(168,118,58,0.10);
-  --accent-wash: rgba(168,118,58,0.08);
-  --accent-wash-strong: rgba(168,118,58,0.16);
-  --hero-shadow: rgba(168,118,58,0.30);
-}
+.full-details{margin-top:14px;background:var(--panel);border:1px solid var(--border);border-radius:9px;overflow:hidden;scroll-margin-top:20px}.full-details>summary{cursor:pointer;padding:15px 20px;font:600 16px var(--serif);color:var(--gold);list-style:none;display:flex;align-items:center;justify-content:space-between}.full-details>summary::-webkit-details-marker{display:none}.full-details>summary::after{content:'+';font:600 22px var(--sans);color:var(--violet)}.full-details[open]>summary::after{content:'−'}.full-details>summary:hover{background:#2b2338}.detail-body{padding:10px 20px 20px;border-top:1px solid var(--border);color:#d8cee6}.detail-body h2{font:600 21px var(--serif);color:var(--gold);margin:19px 0 8px}.detail-body h3{font:600 17px var(--serif);color:#eee3fd;margin:2px 0 10px}.detail-body p{margin:6px 0 12px}.full-chapter{margin-top:23px}.full-chapter:first-child{margin-top:0}.full-rule{border-top:1px solid var(--border);padding:16px 0 5px}.full-rule:first-child{border-top:0}.full-rule-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}.full-rule-card{padding:15px;border:1px solid var(--border);border-radius:7px;background:#211b2c}.detail-body blockquote{margin:12px 0;padding:10px 14px;border-left:3px solid var(--gold);background:#292136;color:#f2dfb7}.table-wrap{overflow:auto;margin:10px 0 16px}.detail-body table{border-collapse:collapse;width:100%;font-size:13px}.detail-body td,.detail-body th{border:1px solid #4b3d5b;padding:9px 10px;vertical-align:top}.detail-body td:first-child{color:var(--gold);min-width:110px;font-weight:600;background:#241c30}.inline-link{color:var(--violet);text-decoration:underline}.badge-text{font-size:11px;color:var(--gold);border:1px solid var(--border);border-radius:5px;padding:7px 10px;background:#211b2c}.race-grid{grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;align-items:stretch}.race{display:flex;flex-direction:column;overflow:visible;background:var(--panel);min-width:0;padding:0;transform:none!important}.race[hidden]{display:none}.flip-stage{flex:1;perspective:1300px;cursor:pointer;display:flex;min-height:360px}.flip-inner{width:100%;position:relative;display:grid;min-height:100%;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.22,.67,.24,1);border-radius:8px 8px 0 0}.race.is-flipped .flip-inner{transform:rotateY(180deg)}.flip-front,.flip-back{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;min-width:0;border-radius:8px 8px 0 0;overflow:hidden}.flip-front{padding:20px;background:radial-gradient(ellipse at 90% 0%,#3e2d55 0%,transparent 65%),linear-gradient(120deg,#241d32,#1d1925)}.flip-front h3{font:600 22px var(--serif);color:#f1e7ff;margin:3px 0 11px}.flip-front .race-role{font-size:10px;color:var(--gold);letter-spacing:1px;text-transform:uppercase;margin:0}.race-description{font-size:13px;color:#d2c6e0;margin:0 0 13px;line-height:1.6}.race-stats{list-style:none;padding:0;margin:0;display:grid;gap:7px}.race-stats li{font-size:12px;color:#cabeD9;line-height:1.55;border-left:2px solid #735298;padding:3px 0 3px 8px}.flip-back{transform:rotateY(180deg);position:relative;background:radial-gradient(ellipse at center,#49345e 0%,#17131f 75%);display:flex;flex-direction:column}.flip-back .race-image{position:absolute;inset:0 0 38px;height:auto;min-height:0;background:transparent;overflow:visible;margin:0;padding:10px}.flip-back .race-image img{position:absolute;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px);object-fit:contain;object-position:center center;border-radius:5px}.flip-back .race-image img[hidden]{display:none}.image-caption{position:absolute;left:0;right:0;bottom:0;text-align:center;padding:8px;font:600 15px var(--serif);color:var(--gold);background:#191420;z-index:2}.flip-btn{display:block;position:relative;width:100%;background:#30233f;border:0;border-top:1px solid #554264;min-height:42px;border-radius:0 0 8px 8px;color:#e9dafb;font-weight:600;font-size:12px;padding:10px}.flip-btn:hover{background:#49335f}.class-grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}.class-card{padding:16px;min-height:145px}.class-card ul{margin:12px 0 0;padding:0 0 0 16px;color:#cfc3dd;font-size:12px}.class-card li+li{margin-top:6px}.class-card span{color:var(--gold);font-size:12px}
+@media(max-width:700px){.race-grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}.flip-stage{min-height:330px}.detail-body{padding:10px 12px}.class-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}.class-card{padding:12px}.flip-front h3{font-size:20px}}@media(prefers-reduced-motion:reduce){.flip-inner{transition:none}}
+</style></head>
+<body><a class="skip" href="#conteudo">Pular para o conteúdo</a><div class="shell">
+<aside class="sidebar" id="menu"><a class="brand" href="#inicio"><span class="brand-mark">✧</span><strong>VAREL</strong><small>CRÔNICAS DO REINO</small></a><div><p class="nav-label">COMPÊNDIO</p><nav class="nav" aria-label="Seções"><a href="#inicio" class="active"><span>⌂</span>Início</a><a href="#historia"><span>☷</span>História</a><a href="#regras"><span>▤</span>Regras</a><a href="#racas"><span>✧</span>Raças</a><a href="#classes"><span>⚔</span>Classes</a></nav><p class="nav-label">PERSONAGEM</p><nav class="nav" aria-label="Ficha"><a href="https://luk3eh.github.io/Grimorio/"><span>♛</span>Grimório · Fichas ↗</a></nav></div><div class="side-footer"><b>✦ Varel &amp; Aetherion</b><br>Explore o mundo antes de criar seu personagem.</div></aside>
+<main id="conteudo"><header class="top"><div class="breadcrumbs"><button type="button" class="btn mobile" id="menuButton" aria-controls="menu" aria-expanded="false">☰ Menu</button> Varel / <b>Compêndio</b></div><a class="btn primary" href="https://luk3eh.github.io/Grimorio/">▣ Abrir fichas ↗</a></header><div class="wrap" id="inicio">
+<header class="hero"><div class="hero-copy"><p class="eyebrow">Crônicas de Varel · Guia do aventureiro</p><h1>Varel<span>O reino além do mar</span></h1><p class="intro">Além do Mar Sem Fim, as raízes da Elyndra guardam segredos de civilizações esquecidas. Conheça a Essência, as linhagens e os caminhos que darão forma à sua jornada.</p><div class="hero-cta"><a class="btn primary" href="https://luk3eh.github.io/Grimorio/">✧ Criar ou abrir ficha ↗</a><a class="btn" href="#historia">Explorar o mundo ↓</a></div></div><div class="sigil" aria-hidden="true"><svg viewBox="0 0 240 240" fill="none" stroke="currentColor"><circle cx="120" cy="120" r="108" stroke-opacity=".4"/><circle cx="120" cy="120" r="97" stroke-dasharray="2 8"/><circle cx="120" cy="120" r="76" stroke-opacity=".55"/><path d="M120 12L228 120 120 228 12 120Z" stroke-opacity=".55"/><path d="M120 44L142 98 196 120 142 142 120 196 98 142 44 120 98 98Z" stroke-width="2"/><path d="M120 62V177M120 84L93 110M120 84L147 110M120 126L82 151M120 126L158 151M120 152L103 169M120 152L137 169" stroke-width="2.4" stroke-linecap="round"/><circle cx="120" cy="120" r="9" fill="#e5c58f"/><circle cx="120" cy="12" r="4" fill="currentColor"/><circle cx="228" cy="120" r="4" fill="currentColor"/><circle cx="120" cy="228" r="4" fill="currentColor"/><circle cx="12" cy="120" r="4" fill="currentColor"/></svg><span class="caption">✦ O SELO DA ESSÊNCIA ✦</span></div></header>
+<div class="stats"><div class="stat"><strong>21</strong><span>Raças jogáveis</span></div><div class="stat"><strong>20</strong><span>Classes disponíveis</span></div><div class="stat"><strong>1d12</strong><span>Teste não treinado</span></div><div class="stat"><strong>1d20</strong><span>Teste treinado</span></div></div>
+<section id="historia"><div class="section-head"><div><p class="eyebrow">Livro I · O mundo</p><h2>História de Varel</h2><p>Os acontecimentos que moldaram o reino.</p></div><a class="btn" href="#historia-completa" data-open="historia-completa">História completa ↓</a></div><div class="lore-grid"><article class="panel"><h3>As raízes da Elyndra</h3><p>Isolados por um oceano imenso, os povos de Varel cresceram ao redor da árvore branca Elyndra, fonte de uma energia conhecida como Essência. A descoberta de ruínas inscritas com a palavra AETHER e o aparecimento de sinais de um mundo além do mar colocaram em dúvida tudo o que o reino conhecia. Hoje, na capital Elyndor, a monarquia guarda segredos antigos enquanto o Eclipse Carmesim anuncia novas mudanças.</p></article><article class="panel timeline"><article><em>01</em><div><b>Era do Primeiro Rei</b><small>O surgimento da civilização e da Essência.</small></div></article><article><em>02</em><div><b>Guerra das Duas Coroas</b><small>Valen e Nareth disputam a Elyndra.</small></div></article><article><em>03</em><div><b>Eclipse Carmesim</b><small>O despertar das raízes e novas anomalias.</small></div></article></article></div><details class="full-details" id="historia-completa"><summary>✧ Ler a história completa</summary><div class="detail-body">
+  <section class="full-chapter">
+    <article class="full-rule">
+      <h3>A Era do Primeiro Rei</h3>
+      
+        <p>Varel nasceu em uma terra distante, separada do restante do mundo por um oceano tão vasto que os antigos o chamavam de Mar Sem Fim. As primeiras civilizações surgiram ao redor de uma enorme árvore branca, conhecida como Elyndra. Suas raízes atravessavam toda a terra e, segundo as antigas lendas, carregavam uma energia diferente da mana conhecida pelos povos de outros continentes.</p>
+        <p>Essa energia ficou conhecida como Essência. Durante milhares de anos, Varel cresceu completamente isolado, e seus habitantes acreditavam que eram os únicos povos existentes no mundo. Até que encontraram as primeiras ruínas.</p>
+      
+    </article>
 
-*{ box-sizing:border-box; }
-html{ scroll-behavior:smooth; }
-body{
-  margin:0;
-  min-height:100vh;
-  background:
-    radial-gradient(1200px 700px at 15% -10%, var(--glow1), transparent 60%),
-    radial-gradient(900px 600px at 100% 0%, var(--glow2), transparent 55%),
-    var(--void);
-  color:var(--parchment);
-  font-family:var(--body);
-  font-size:18px;
-  line-height:1.7;
-  transition:background-color 0.4s ease, color 0.4s ease;
-}
-@media (prefers-reduced-motion: reduce){
-  html{ scroll-behavior:auto; }
-  *{ animation-duration:0.001ms !important; transition-duration:0.001ms !important; }
-}
+    <article class="full-rule">
+      <h3>As Ruínas do Céu</h3>
+      
+        <p>As ruínas foram encontradas nas profundezas de uma montanha. Não pertenciam a nenhuma civilização conhecida de Varel. Suas construções eram feitas de um material extremamente resistente, coberto por símbolos que ninguém conseguia traduzir. Os estudiosos descobriram apenas uma palavra repetida em quase todas as paredes.</p>
+        <blockquote>AETHER.</blockquote>
+        <p>Ninguém sabia seu significado. Alguns acreditavam ser o nome de uma antiga divindade. Outros acreditavam que era o nome de um lugar. As pesquisas foram abandonadas depois que vários estudiosos começaram a ter o mesmo sonho: um coração brilhando no céu, uma guerra, nove grandes territórios, e um continente sendo destruído.</p>
+        <p>Os registros sobre esse acontecimento foram escondidos pelo primeiro rei de Varel.</p>
+      
+    </article>
 
-h1,h2,h3,.nav-item span{ font-family:var(--display); font-weight:600; letter-spacing:0.02em; margin:0; }
-a{ color:var(--brass-bright); text-decoration:none; }
-::selection{ background:var(--accent); color:#fff; }
+    <article class="full-rule">
+      <h3>A Guerra das Duas Coroas</h3>
+      
+        <p>Séculos depois, Varel foi dividido entre dois grandes impérios: Valen, conhecido por seus guerreiros e cavaleiros, e Nareth, conhecido por seus magos e estudiosos. Durante quase cinquenta anos, os dois impérios lutaram pelo controle da Elyndra — até que algo caiu do céu.</p>
+        <p>Um fragmento brilhante atravessou as nuvens e atingiu o centro da floresta. Quando os soldados chegaram ao local, encontraram uma pedra negra cercada por raízes. Dentro dela havia uma criatura que ninguém em Varel conhecia — possuía escamas, chifres, e olhos semelhantes aos de um dragão.</p>
+        <p>Antes de morrer, a criatura pronunciou algumas palavras.</p>
+        <blockquote>&quot;Os dragões ainda vivem...&quot;</blockquote>
+        <p>Foi a primeira vez que o nome dragão apareceu na história de Varel. E também a primeira vez que alguém mencionou Aetherium.</p>
+      
+    </article>
 
-/* ============ ornamental divider ============ */
-.divider{ display:flex; align-items:center; gap:14px; margin:1.6rem 0; }
-.divider .line{ flex:1; height:1px; background:linear-gradient(90deg, transparent, var(--brass), transparent); }
-.divider svg{ flex-shrink:0; opacity:0.85; color:var(--brass-bright); }
+    <article class="full-rule">
+      <h3>O Reino Atual</h3>
+      
+        <p>Hoje Varel é governado por uma monarquia que tenta manter essas histórias enterradas. A capital, Elyndor, foi construída sobre as antigas raízes da Elyndra. É uma cidade gigantesca, dividida em três níveis: no nível superior vivem a nobreza e a família real; no nível intermediário estão comerciantes, aventureiros e artesãos; e abaixo da cidade existem ruínas muito mais antigas, das quais ninguém sabe quem as construiu. A entrada é proibida. Oficialmente.</p>
+      
+    </article>
 
-/* ============ theme switcher ============ */
-.theme-switch{
-  display:flex; justify-content:center; align-items:center; gap:0.7rem;
-  padding:0.55rem 1rem;
-  background:var(--void-2);
-  border-bottom:1px solid var(--line);
-  flex-wrap:wrap;
-}
-.theme-switch .label{
-  color:var(--parchment-faint);
-  letter-spacing:0.14em;
-  text-transform:uppercase;
-  font-family:var(--display);
-  font-size:0.68rem;
-}
-.theme-switch .group{
-  display:inline-flex;
-  border:1px solid var(--line);
-  border-radius:999px;
-  overflow:hidden;
-}
-.theme-btn{
-  display:flex; align-items:center; gap:0.5rem;
-  padding:0.4rem 0.95rem;
-  background:transparent;
-  border:none;
-  color:var(--parchment-dim);
-  cursor:pointer;
-  font-family:var(--display);
-  font-size:0.78rem;
-  transition:all 0.25s ease;
-}
-.theme-btn .swatch{ width:11px; height:11px; border-radius:50%; box-shadow:0 0 0 1px rgba(0,0,0,0.25) inset; flex-shrink:0; }
-.theme-btn[data-theme="azul"] .swatch{ background:linear-gradient(135deg, #E7C877, #2F5FA8); }
-.theme-btn[data-theme="branco"] .swatch{ background:linear-gradient(135deg, #C9A227, #F7F1E3); }
-.theme-btn.active{ background:var(--accent-wash-strong); color:var(--parchment); }
-.theme-btn:hover{ color:var(--parchment); }
+    <article class="full-rule">
+      <h3>As Diferenças entre Varel e Aetherium</h3>
+      
+        <p>Varel desenvolveu uma forma própria de energia: a Essência. Ela é influenciada pela alma e pelas emoções de cada indivíduo — por isso, duas pessoas podem possuir a mesma técnica, mas manifestá-la de maneiras completamente diferentes.</p>
+        <p>Entretanto, nos últimos anos algo mudou: a Essência começou a reagir à mana, e ninguém sabe por quê. Criaturas começaram a nascer com características que não pertencem às espécies de Varel — algumas possuem asas, outras escamas, e outras apresentam características de raças que, segundo os estudiosos locais, não existem.</p>
+      
+    </article>
 
-/* ============ page header (small, on every inner page) ============ */
-header.page-head{
-  padding:3.6rem 1.5rem 2.6rem;
-  text-align:center;
-  border-bottom:1px solid var(--line);
-  position:relative;
-}
-header.page-head .eyebrow{
-  font-family:var(--display);
-  font-size:0.74rem;
-  letter-spacing:0.38em;
-  text-transform:uppercase;
-  color:var(--brass-bright);
-  display:block;
-  margin-bottom:0.9rem;
-}
-header.page-head h1{
-  font-family:var(--display-deco);
-  font-size:clamp(2rem, 4.6vw, 3rem);
-  color:var(--parchment);
-}
-header.page-head p{
-  max-width:560px;
-  margin:1rem auto 0;
-  color:var(--parchment-dim);
-  font-style:italic;
-}
+    <article class="full-rule">
+      <h3>O Visitante</h3>
+      
+        <p>Há aproximadamente vinte anos, um homem apareceu em Varel. Ele chegou sozinho, sem navio, sem documentos, sem memória. A única coisa encontrada com ele era uma espada quebrada contendo um símbolo desconhecido: um círculo dividido em nove partes — o mesmo símbolo encontrado nas ruínas antigas.</p>
+        <p>O homem passou os últimos anos vivendo como ferreiro. Nunca contou de onde veio. Até que, pouco antes de morrer, disse ao rei:</p>
+        <blockquote>&quot;Se algum dia vocês encontrarem pessoas vindas do outro lado do mar... não contem a elas sobre o Coração.&quot;</blockquote>
+        <p>Ninguém entendeu o que ele quis dizer.</p>
+      
+    </article>
 
-/* ============ hero (capa / home only) ============ */
-header.hero{
-  position:relative;
-  min-height:74vh;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  padding:4.5rem 1.5rem 4rem;
-  overflow:hidden;
-  border-bottom:1px solid var(--line);
-}
-header.hero::before{
-  content:"";
-  position:absolute; inset:0;
-  background:repeating-linear-gradient(0deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 3px);
-  pointer-events:none;
-}
-.eyebrow{
-  font-family:var(--display);
-  font-size:0.78rem;
-  letter-spacing:0.42em;
-  text-transform:uppercase;
-  color:var(--brass-bright);
-  margin-bottom:1.4rem;
-}
-.hero h1{
-  font-family:var(--display-deco);
-  font-size:clamp(2.6rem, 6vw, 4.6rem);
-  color:var(--parchment);
-  text-shadow:0 2px 26px var(--hero-shadow);
-  line-height:1.08;
-}
-.hero p.tagline{
-  max-width:640px;
-  margin:1.6rem auto 0;
-  color:var(--parchment-dim);
-  font-size:1.22rem;
-  font-style:italic;
-}
-.hero .note{
-  margin-top:2.6rem;
-  font-size:0.86rem;
-  color:var(--parchment-faint);
-  border:1px solid var(--line);
-  padding:0.6rem 1.1rem;
-  border-radius:3px;
-  background:rgba(0,0,0,0.08);
-}
-.hero .cards{
-  margin-top:3.2rem;
-  display:flex; flex-wrap:wrap; justify-content:center; gap:0.8rem;
-}
-.hero .cards a{
-  display:flex; align-items:center; gap:0.5rem;
-  padding:0.7rem 1.3rem;
-  border:1px solid var(--line);
-  border-radius:999px;
-  color:var(--parchment-dim);
-  font-family:var(--display);
-  font-size:0.88rem;
-  transition:all 0.25s ease;
-}
-.hero .cards a:hover{ color:var(--parchment); border-color:var(--brass); background:var(--accent-wash); }
-.hero .cards .seal{
-  width:8px; height:8px; border-radius:50%;
-  background:radial-gradient(circle at 35% 30%, var(--brass-bright), var(--accent) 75%);
-}
+    <article class="full-rule">
+      <h3>O Eclipse</h3>
+      
+        <p>Recentemente, algo ainda mais estranho começou a acontecer. O céu de Varel apresentou uma coloração avermelhada durante alguns minutos — um fenômeno que os astrônomos chamaram de Eclipse Carmesim. Na mesma noite, dezenas de criaturas sofreram mutações: algumas morreram, outras evoluíram, e algumas simplesmente desapareceram.</p>
+        <p>No dia seguinte, uma criatura desconhecida foi encontrada morta próxima à costa. Seu corpo possuía uma pequena marca no peito — um símbolo antigo, o mesmo símbolo encontrado nas ruínas.</p>
+        <p>E, pela primeira vez em milhares de anos, as raízes da Elyndra começaram a brilhar.</p>
+      
+    </article>
+  </section>
+</div></details></section>
+<section id="regras"><div class="section-head"><div><p class="eyebrow">Livro II · O sistema</p><h2>Regras essenciais</h2><p>Antes da primeira sessão, conheça os fundamentos.</p></div><a class="btn" href="#regras-completas" data-open="regras-completas">Regras completas ↓</a></div><div class="rules"><article class="panel rule"><span class="number">1d12</span><h3>Não treinado</h3><p>Some o atributo e outros bônus. Um 1 natural representa falha crítica.</p></article><article class="panel rule"><span class="number">1d20</span><h3>Treinado</h3><p>Some o atributo, o bônus de treinamento e outros modificadores.</p></article><article class="panel rule"><span class="number">PE</span><h3>Pontos de evolução</h3><p>Avance por missões, descobertas e treinamento; gaste PE para evoluir.</p></article><article class="panel rule"><span class="number">PG</span><h3>Pontos de glória</h3><p>Um recurso especial inicial para momentos heroicos, sob controle do mestre.</p></article><article class="panel rule"><span class="number">IV</span><h3>Atributos principais</h3><p>Força, Agilidade, Intelecto e Resistência definem suas capacidades.</p></article><article class="panel rule"><span class="number">✦</span><h3>Habilidades</h3><p>Crie e evolua habilidades conforme suas regras de dano, alcance e efeitos.</p></article></div><details class="full-details" id="regras-completas"><summary>✧ Consultar todo o sistema de regras</summary><div class="detail-body">
+  <section class="full-chapter">
+    <p>O sistema completo do Grimório — dados, evolução de personagem, atributos e criação de habilidades.</p>
 
-/* ============ nav — wax seals, real links ============ */
-nav.tabs{
-  position:sticky; top:0; z-index:20;
-  display:flex; justify-content:center; gap:0.4rem;
-  padding:0.9rem 1rem;
-  background:var(--void-2);
-  border-bottom:1px solid var(--line);
-  overflow-x:auto;
-}
-.nav-item{
-  display:flex; align-items:center; gap:0.55rem;
-  padding:0.55rem 1.1rem;
-  border:1px solid transparent;
-  border-radius:999px;
-  background:none;
-  color:var(--parchment-dim);
-  font-size:0.92rem;
-  white-space:nowrap;
-  transition:all 0.25s ease;
-}
-.nav-item .seal{
-  width:9px; height:9px; border-radius:50%;
-  background:radial-gradient(circle at 35% 30%, var(--brass-bright), var(--accent) 75%);
-  box-shadow:0 0 0 2px rgba(176,141,62,0.15);
-  transition:box-shadow 0.25s ease, transform 0.25s ease;
-}
-.nav-item:hover{ color:var(--parchment); border-color:var(--line); }
-.nav-item.active{
-  color:var(--parchment);
-  background:var(--accent-wash-strong);
-  border-color:var(--brass);
-}
-.nav-item.active .seal{
-  box-shadow:0 0 0 3px rgba(217,179,108,0.28), 0 0 14px 2px var(--accent-bright);
-  transform:scale(1.15);
-}
+    <article class="full-rule">
+      <h3>Rolagem de Dados</h3>
+      
+        <p>Sempre que um personagem tentar realizar uma ação cujo resultado seja incerto, o Mestre solicitará um teste. O atributo e a perícia utilizados dependem inteiramente da situação enfrentada.</p>
+        <p><b>Dados utilizados:</b> 1d12 quando o personagem não possui treinamento na perícia; 1d20 quando é treinado. Depois, soma-se o modificador do atributo correspondente e quaisquer outros bônus aplicáveis.</p>
+        <div class="table-wrap"><table>
+          <tr><td>Sem treinamento</td><td>1d12 + Modificador do Atributo + Outros Bônus</td></tr>
+          <tr><td>Com treinamento</td><td>1d20 + Modificador do Atributo + Bônus de Treinamento + Outros Bônus</td></tr>
+        </table></div>
+        
+          <blockquote>&quot;Mestre, quero pular o muro.&quot; — &quot;Faça um teste de Reflexos (Destreza).&quot; Se não for treinado: 1d12 + 3 (Destreza). Se for treinado e tiver +2 de Perícias: 1d20 + 3 (Destreza) + 2 (Perícias) → 1d20 + 5.</blockquote>
+        
+      
+    </article>
 
-/* ============ page body ============ */
-main{ max-width:920px; margin:0 auto; padding:0 1.5rem; }
-section.panel{ padding:4.2rem 0; }
+    <article class="full-rule">
+      <h3>Falhas e Acertos Críticos</h3>
+      
+        <p><b>Falha Crítica:</b> quando um teste com 1d12 (sem treinamento) resulta em 1 natural, ocorre uma Falha Crítica — um erro grave que piora significativamente a situação imediata. Exemplos: cair ao escalar, quebrar ferramentas de arrombamento, ofender gravemente um alvo em testes sociais. Os efeitos exatos ficam a critério do Mestre.</p>
+        <p><b>Limite dos não treinados:</b> em um teste com 1d12, o resultado 12 natural não é Acerto Crítico — mesmo no maior valor possível, o personagem alcança apenas o ápice do desempenho leigo, tratado como sucesso normal caso supere a dificuldade.</p>
+      
+    </article>
 
-.kicker{
-  font-family:var(--display);
-  font-size:0.78rem;
-  letter-spacing:0.32em;
-  text-transform:uppercase;
-  color:var(--brass-bright);
-  display:block;
-  margin-bottom:0.8rem;
-}
-section.panel h2{ font-size:clamp(1.7rem, 3.4vw, 2.3rem); color:var(--parchment); }
+    <article class="full-rule">
+      <h3>Pontos de Evolução (PE)</h3>
+      
+        <p>Os PE quantificam a experiência, cicatrizes e conhecimentos adquiridos, e podem ser gastos para desenvolver o personagem livremente.</p>
+        <div class="table-wrap"><table>
+          <tr><td>Combate simples</td><td>1 PE</td></tr>
+          <tr><td>Combate difícil / desafiador</td><td>2 PE</td></tr>
+          <tr><td>Derrotar um Chefe de Fase</td><td>4 PE</td></tr>
+          <tr><td>Treinamento curto (1–3 dias)</td><td>1 PE</td></tr>
+          <tr><td>Treinamento intenso (1 semana+)</td><td>2 PE</td></tr>
+          <tr><td>Descobrir um segredo importante</td><td>1 PE</td></tr>
+          <tr><td>Missão secundária</td><td>2 PE</td></tr>
+          <tr><td>Missão principal</td><td>3 PE</td></tr>
+          <tr><td>Ato heroico memorável</td><td>3 a 5 PE</td></tr>
+          <tr><td>Roleplay excepcional</td><td>1 PE</td></tr>
+        </table></div>
+        <p><b>Gastando PE:</b> aprender uma nova perícia (passa a ser treinado, rola 1d20), melhorar uma perícia existente (+1 no bônus), aprender um talento ou uma passiva, desenvolver uma personalidade, ou evoluir uma habilidade existente. Os custos exatos são definidos com o Mestre.</p>
+        <p><b>Limite de evolução temporária:</b> por descanso longo ou período de treinamento, o personagem assimila no máximo 1 Talento, 1 Passiva, 1 Personalidade e qualquer quantidade de melhorias de perícia (desde que tenha PE).</p>
+      
+    </article>
 
-.lede{
-  font-size:1.28rem;
-  color:var(--parchment-dim);
-  max-width:60ch;
-  margin-top:1rem;
-}
+    <article class="full-rule">
+      <h3>Pontos de Glória (PG)</h3>
+      
+        <p>No início de toda campanha, cada jogador recebe exatamente 1 Ponto de Glória, para ações heroicas de &quot;virar a mesa&quot; — seja em um momento crítico ou para aumentar uma capacidade temporariamente.</p>
+        <blockquote>Recurso severamente limitado: o Mestre pode optar por nunca recarregar este ponto durante a campanha. Gaste com sabedoria.</blockquote>
+      
+    </article>
+  </section>
 
-.lore p{ max-width:66ch; color:var(--parchment); }
-.lore p:first-of-type::first-letter{
-  font-family:var(--display-deco);
-  font-size:3.6rem;
-  float:left;
-  line-height:0.8;
-  padding:0.1rem 0.5rem 0 0;
-  color:var(--brass-bright);
-}
-.lore .aside{
-  margin-top:1.6rem;
-  padding:1.1rem 1.3rem;
-  border-left:2px solid var(--accent-bright);
-  background:var(--accent-wash);
-  font-style:italic;
-  color:var(--parchment-dim);
-}
+  <section class="full-chapter">
+    <p class="eyebrow">Os pilares</p>
+    <h2>Sistema de Atributos</h2>
+    <p>Os quatro pilares que definem as capacidades do personagem. Focar excessivamente em um pode deixar outras áreas perigosamente defasadas.</p>
 
-/* ============ card grids (raças / classes) ============ */
-.grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
-  gap:1.1rem;
-  margin-top:2.2rem;
-}
-.card{
-  background:linear-gradient(180deg, var(--panel), var(--void-2));
-  border:1px solid var(--line);
-  border-radius:6px;
-  padding:1.5rem 1.5rem 1.6rem;
-  box-shadow:var(--shadow);
-  position:relative;
-}
-.card::before{
-  content:"";
-  position:absolute; top:0; left:0; right:0; height:2px;
-  background:linear-gradient(90deg, transparent, var(--brass), transparent);
-  opacity:0.7;
-}
-.card .icon{ width:38px; height:38px; margin-bottom:0.9rem; color:var(--brass-bright); }
-.card h3{ font-size:1.15rem; color:var(--parchment); margin-bottom:0.35rem; }
-.card .role{ font-size:0.82rem; color:var(--brass-bright); letter-spacing:0.08em; text-transform:uppercase; margin-bottom:0.8rem; display:block; }
-.card p{ color:var(--parchment-dim); font-size:0.98rem; margin:0 0 0.9rem; }
-.card ul{ margin:0; padding-left:1.15rem; color:var(--parchment-dim); font-size:0.92rem; }
-.card li{ margin-bottom:0.3rem; }
-.card li b{ color:var(--parchment); font-weight:600; }
+    <div class="full-rule-grid">
+      <article class="full-rule-card">
+        
+        <h3>Força</h3>
+        <p>O atributo mais importante para causar dano diretamente ou realizar atividades de esforço físico bruto extremo.</p>
+        <ul><li>Danos físicos começam mais fracos (1d3), mas podem aplicar <b>Imobilizar, Restringir e Nocautear</b></li></ul>
+      </article>
+      <article class="full-rule-card">
+        
+        <h3>Agilidade</h3>
+        <p>Define velocidade de movimento, percepção e coordenação física rápida. Usada para organizar a ordem de combate.</p>
+        <ul><li>Define <b>Iniciativa</b>, testes de esportes, velocidade manual e reações; soma em esquivas ou reflexos contra ataques ocultos</li></ul>
+      </article>
+      <article class="full-rule-card">
+        
+        <h3>Intelecto</h3>
+        <p>Mede a capacidade mental, dentro ou fora de cenários de combate direto.</p>
+        <ul><li>Soma em testes de inteligência, investigação, enganação, decodificação e compreensão de enigmas</li></ul>
+      </article>
+      <article class="full-rule-card">
+        
+        <h3>Resistência</h3>
+        <p>Defesa natural e vigor: o quanto o corpo aguenta apanhar e levantar para continuar lutando.</p>
+        <ul><li>Funciona como defesa contra dano físico ao <b>Bloquear</b>: (1d12 ou 1d20) + Resistência + Escudo</li></ul>
+      </article>
+    </div>
+  </section>
 
-/* ============ regras ============ */
-.rule-block{
-  margin-top:2.2rem;
-  background:var(--panel);
-  border:1px solid var(--line);
-  border-radius:6px;
-  overflow:hidden;
-}
-.rule-block h3{
-  font-size:1rem;
-  padding:1rem 1.4rem;
-  background:var(--accent-wash-strong);
-  border-bottom:1px solid var(--line);
-  color:var(--parchment);
-}
-.rule-block .body{ padding:1.3rem 1.4rem 1.5rem; color:var(--parchment-dim); font-size:0.98rem; }
-.rule-block table{ width:100%; border-collapse:collapse; margin-top:0.8rem; font-size:0.92rem; }
-.rule-block td{ padding:0.4rem 0.6rem; border-bottom:1px solid var(--line); color:var(--parchment-dim); }
-.rule-block td:first-child{ color:var(--brass-bright); font-family:var(--display); font-size:0.82rem; white-space:nowrap; }
+  <section class="full-chapter">
+    <p class="eyebrow">Habilidades</p>
+    <h2>Balanceamento e Criação de Habilidades</h2>
+    <p>As habilidades são catalogadas de acordo com sua utilidade, e cada escolha altera o custo final em Pontos de Evolução.</p>
 
-/* ============ footer ============ */
-footer{
-  text-align:center;
-  padding:3.5rem 1.5rem 4rem;
-  color:var(--parchment-faint);
-  font-size:0.86rem;
-}
-footer .divider{ max-width:220px; margin-left:auto; margin-right:auto; }
+    <article class="full-rule">
+      <h3>Ranks de Dano</h3>
+      
+        <div class="table-wrap"><table>
+          <tr><td>Rank A</td><td>1d12 — Custo: 4 PE por dado</td></tr>
+          <tr><td>Rank B</td><td>1d8 — Custo: 3 PE por dado</td></tr>
+          <tr><td>Rank C</td><td>1d4 — Custo: 2 PE por dado</td></tr>
+          <tr><td>Rank D</td><td>1d2 — Custo: 1 PE por dado</td></tr>
+          <tr><td>Rank E</td><td>Sem dano, sem custo (outras funções)</td></tr>
+        </table></div>
+      
+    </article>
 
-@media (max-width:640px){
-  section.panel{ padding:3rem 0; }
-  nav.tabs{ justify-content:flex-start; }
-}
+    <article class="full-rule">
+      <h3>Ranks de Alcance</h3>
+      
+        <div class="table-wrap"><table>
+          <tr><td>Rank A</td><td>12 metros — Custo: 4 PE</td></tr>
+          <tr><td>Rank B</td><td>9 metros — Custo: 3 PE</td></tr>
+          <tr><td>Rank C</td><td>6 metros — Custo: 2 PE</td></tr>
+          <tr><td>Rank D</td><td>3 metros — Custo: 1 PE</td></tr>
+          <tr><td>Rank E</td><td>Alcance pessoal — Custo: 0 PE</td></tr>
+        </table></div>
+      
+    </article>
 
-</style>
-</head>
-<body>
-<div class="theme-switch">
-  <span class="label">Tema</span>
-  <div class="group">
-    <button type="button" class="theme-btn" data-theme="azul"><span class="swatch"></span>Azul Místico</button>
-    <button type="button" class="theme-btn" data-theme="branco"><span class="swatch"></span>Branco &amp; Dourado</button>
+    <article class="full-rule">
+      <h3>Ranks e Regras de Efeitos</h3>
+      
+        <p>Adiciona-se +1 PE por efeito agressivo. Após o primeiro efeito, o custo do próximo dobra consecutivamente.</p>
+        <p><b>Progressão de custo:</b> 1º efeito (+1 PE) → 2º efeito (+2 PE) → 3º efeito (+4 PE)...</p>
+        <blockquote>
+          <b>Exemplo — Raio que Extermina os Fracos:</b><br>
+          Dano: Rank A (3d12) → 12 PE · Alcance: Rank A → 4 PE · Efeitos: Sangramento I (+1), Atordoamento I (+2), Absorver I (+4)<br>
+          <b>Custo total: 23 PE</b>
+        </blockquote>
+      
+    </article>
+  </section>
+
+  <section class="full-chapter">
+    <p class="eyebrow">Status negativos</p>
+    <h2>Condições Negativas</h2>
+    <p>Efeitos que alteram diretamente o desempenho e a sobrevivência das criaturas em combate.</p>
+
+    <article class="full-rule">
+      
+        <div class="table-wrap"><table>
+          <tr><td>Sangramento</td><td>Sofre dano contínuo a cada turno</td></tr>
+          <tr><td>Queimadura</td><td>Sofre dano de fogo por turno até apagar as chamas</td></tr>
+          <tr><td>Envenenado</td><td>Sofre dano por turno e penalidade em testes físicos</td></tr>
+          <tr><td>Eletrificado</td><td>Perde totalmente a Reação até o início do próximo turno</td></tr>
+          <tr><td>Atordoado</td><td>Não pode realizar Ações Bônus e sofre penalidades severas na defesa</td></tr>
+          <tr><td>Imobilizado</td><td>Não pode se mover de seu espaço, mas ainda pode realizar ações</td></tr>
+        </table></div>
+      
+    </article>
+  </section>
+
+  <section class="full-chapter">
+    <p class="eyebrow">Ficha</p>
+    <h2>Criação de Ficha</h2>
+    <p>Preencha, role dados e acompanhe atributos, perícias e inventário direto no site — tudo automatizado.</p>
+    <article class="full-rule">
+      
+        <p>Mantenha a ficha sempre atualizada seguindo as diretrizes de Pontos de Evolução (PE) estabelecidas pelo Mestre da mesa.</p>
+        <p><a class="inline-link" href="https://luk3eh.github.io/Grimorio/">Abrir fichas do Grimório ↗</a></p>
+        
+      
+    </article>
+  </section>
+
+</div></details></section>
+<section id="racas"><div class="section-head"><div><p class="eyebrow">Livro III · Os povos</p><h2>Raças de Varel</h2><p>Escolha a linhagem que dará origem ao seu personagem.</p></div><span class="badge-text">⟳ Clique para virar as cartas</span></div><label class="search"><span aria-hidden="true">⌕</span><input id="raceSearch" type="search" aria-label="Pesquisar raça" placeholder="Buscar raça, linhagem ou descrição..."></label><p class="count" id="raceCount" aria-live="polite">21 raças disponíveis</p><div class="race-grid" id="raceGrid"><article class="race" data-search="Elfos Sábios e Eternos Conhecidos pela longevidade, elegância e ligação profunda com a natureza e a magia. Sua sociedade valoriza o conhecimento e o aperfeiçoamento constante. Status: 40 pontos para dividir entre Vida e Mana Atributos: +3 Intelecto e +2 Agilidade Habilidade racial: Sabedoria Ancestral — percepção refinada para compreender magias, identificar criaturas e interpretar conhecimentos antigos, com precisão arcana Bônus: começa com uma habilidade mágica gratuita fixa no Rank B">
+ <div class="flip-stage" id="race-face-0" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Sábios e Eternos</p><h3>Elfos</h3><p class="race-description">Conhecidos pela longevidade, elegância e ligação profunda com a natureza e a magia. Sua sociedade valoriza o conhecimento e o aperfeiçoamento constante.</p><ul class="race-stats"><li>Status: 40 pontos para dividir entre Vida e Mana</li><li>Atributos: +3 Intelecto e +2 Agilidade</li><li>Habilidade racial: Sabedoria Ancestral — percepção refinada para compreender magias, identificar criaturas e interpretar conhecimentos antigos, com precisão arcana</li><li>Bônus: começa com uma habilidade mágica gratuita fixa no Rank B</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/elfos.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/elfos.png" alt="Ilustração de Elfos" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Elfos</div></div>
   </div>
-</div>
-
-<header class="hero">
-  <span class="eyebrow">Compêndio do mestre</span>
-  <h1>Crônicas de Varel</h1>
-  <p class="tagline">Um mundo de brumas antigas, reinos em ruína e magia que ainda lembra do primeiro fogo.</p>
-  <nav class="cards">
-    <a href="historia.html"><span class="seal"></span>História</a>
-    <a href="racas.html"><span class="seal"></span>Raças</a>
-    <a href="classes.html"><span class="seal"></span>Classes</a>
-    <a href="regras.html"><span class="seal"></span>Regras</a>
-    <a href="ficha.html"><span class="seal"></span>Ficha</a>
-  </nav>
-</header>
-
-<footer>
-  <div class="divider">
-    <div class="line"></div>
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" style="color:var(--brass-bright)"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>
-    <div class="line"></div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-0" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Humanos Adaptáveis e Determinados Humanos não possuem uma característica sobrenatural específica, mas sua capacidade de adaptação permite que sigam praticamente qualquer caminho. Status: 50 pontos para dividir entre Vida e Mana Atributos: +2 em dois atributos à escolha Habilidade racial: Versatilidade — escolha uma perícia para receber +3 permanentemente Bônus: começa com uma habilidade adicional de Rank C">
+ <div class="flip-stage" id="race-face-1" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Adaptáveis e Determinados</p><h3>Humanos</h3><p class="race-description">Humanos não possuem uma característica sobrenatural específica, mas sua capacidade de adaptação permite que sigam praticamente qualquer caminho.</p><ul class="race-stats"><li>Status: 50 pontos para dividir entre Vida e Mana</li><li>Atributos: +2 em dois atributos à escolha</li><li>Habilidade racial: Versatilidade — escolha uma perícia para receber +3 permanentemente</li><li>Bônus: começa com uma habilidade adicional de Rank C</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/humanos.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/humanos.png" alt="Ilustração de Humanos" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Humanos</div></div>
   </div>
-  Crônicas de Varel — estrutura de exemplo. Substitua todo o conteúdo pelo do seu RPG.
-</footer>
-
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-1" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Draconis Herdeiros dos Dragões Seres que possuem uma ligação espiritual com dragões. Sua aparência varia de acordo com sua linhagem e elemento. Status: 60 pontos para dividir entre Vida e Mana Atributos: +3 Força e +2 Resistência Habilidade racial: Herança Dracônica — escolha um elemento — você recebe resistência a ele e manifesta uma característica física de dragão Bônus: começa com uma habilidade elemental gratuita de Rank C Especial: escolha duas partes do corpo para receber características dracônicas, como asas, chifres, cauda ou escamas">
+ <div class="flip-stage" id="race-face-2" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Herdeiros dos Dragões</p><h3>Draconis</h3><p class="race-description">Seres que possuem uma ligação espiritual com dragões. Sua aparência varia de acordo com sua linhagem e elemento.</p><ul class="race-stats"><li>Status: 60 pontos para dividir entre Vida e Mana</li><li>Atributos: +3 Força e +2 Resistência</li><li>Habilidade racial: Herança Dracônica — escolha um elemento — você recebe resistência a ele e manifesta uma característica física de dragão</li><li>Bônus: começa com uma habilidade elemental gratuita de Rank C</li><li>Especial: escolha duas partes do corpo para receber características dracônicas, como asas, chifres, cauda ou escamas</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/draconis.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/draconis.png" alt="Ilustração de Draconis" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Draconis</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-2" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Vampiros Filhos da Noite Uma raça ancestral que utiliza a energia vital de outros seres para manter seu próprio corpo. Status: 50 pontos para dividir entre Vida e Mana Atributos: +3 Agilidade e +2 Presença Habilidade racial: Sede de Sangue — uma vez por turno, ao causar dano corpo a corpo, recupera uma pequena quantidade de Vida Bônus: visão noturna e sentidos sobrenaturais Fraqueza: luz solar intensa reduz suas capacidades">
+ <div class="flip-stage" id="race-face-3" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Filhos da Noite</p><h3>Vampiros</h3><p class="race-description">Uma raça ancestral que utiliza a energia vital de outros seres para manter seu próprio corpo.</p><ul class="race-stats"><li>Status: 50 pontos para dividir entre Vida e Mana</li><li>Atributos: +3 Agilidade e +2 Presença</li><li>Habilidade racial: Sede de Sangue — uma vez por turno, ao causar dano corpo a corpo, recupera uma pequena quantidade de Vida</li><li>Bônus: visão noturna e sentidos sobrenaturais</li><li>Fraqueza: luz solar intensa reduz suas capacidades</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/vampiros.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/vampiros.png" alt="Ilustração de Vampiros" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Vampiros</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-3" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Malus Os Filhos da Força Uma raça conhecida por sua força física e cultura extremamente competitiva. Entre os Malus, poder e inteligência são sinais de respeito. Status: 70 pontos para dividir entre Vida e Mana Atributos: +4 Força e +1 Intelecto Habilidade racial: Instinto de Sobrevivência — quando estiver abaixo de 50% de Vida, recebe +2 em testes físicos Bônus: começa com uma habilidade física de Rank C">
+ <div class="flip-stage" id="race-face-4" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Os Filhos da Força</p><h3>Malus</h3><p class="race-description">Uma raça conhecida por sua força física e cultura extremamente competitiva. Entre os Malus, poder e inteligência são sinais de respeito.</p><ul class="race-stats"><li>Status: 70 pontos para dividir entre Vida e Mana</li><li>Atributos: +4 Força e +1 Intelecto</li><li>Habilidade racial: Instinto de Sobrevivência — quando estiver abaixo de 50% de Vida, recebe +2 em testes físicos</li><li>Bônus: começa com uma habilidade física de Rank C</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/malus.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/malus.png" alt="Ilustração de Malus" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Malus</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-4" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Serafins Filhos da Luz Uma das raças mais raras do mundo. Serafins possuem uma ligação natural com energia divina e são capazes de realizar feitos que outras criaturas considerariam milagres. Status: 40 pontos para dividir entre Vida e Mana Atributos: +3 Espírito e +2 Intelecto Habilidade racial: Bênção Celestial — pode restaurar uma pequena quantidade de Vida de uma criatura através do toque Bônus: começa com uma habilidade sagrada gratuita de Rank B Especial: possui asas e pode desenvolver voo">
+ <div class="flip-stage" id="race-face-5" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Filhos da Luz</p><h3>Serafins</h3><p class="race-description">Uma das raças mais raras do mundo. Serafins possuem uma ligação natural com energia divina e são capazes de realizar feitos que outras criaturas considerariam milagres.</p><ul class="race-stats"><li>Status: 40 pontos para dividir entre Vida e Mana</li><li>Atributos: +3 Espírito e +2 Intelecto</li><li>Habilidade racial: Bênção Celestial — pode restaurar uma pequena quantidade de Vida de uma criatura através do toque</li><li>Bônus: começa com uma habilidade sagrada gratuita de Rank B</li><li>Especial: possui asas e pode desenvolver voo</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/serafins.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/serafins.png" alt="Ilustração de Serafins" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Serafins</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-5" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Kitsunes Mestres das Ilusões Seres espirituais conhecidos por sua inteligência, astúcia e domínio sobre ilusões. Status: 45 pontos para dividir entre Vida e Mana Atributos: +3 Presença e +2 Agilidade Habilidade racial: Ilusão Espiritual — cria uma ilusão visual ou sonora capaz de enganar criaturas comuns Bônus: começa com uma habilidade de ilusão de Rank C Especial: pode desenvolver novas caudas ao aumentar seu poder">
+ <div class="flip-stage" id="race-face-6" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Mestres das Ilusões</p><h3>Kitsunes</h3><p class="race-description">Seres espirituais conhecidos por sua inteligência, astúcia e domínio sobre ilusões.</p><ul class="race-stats"><li>Status: 45 pontos para dividir entre Vida e Mana</li><li>Atributos: +3 Presença e +2 Agilidade</li><li>Habilidade racial: Ilusão Espiritual — cria uma ilusão visual ou sonora capaz de enganar criaturas comuns</li><li>Bônus: começa com uma habilidade de ilusão de Rank C</li><li>Especial: pode desenvolver novas caudas ao aumentar seu poder</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/kitsunes.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/kitsunes.png" alt="Ilustração de Kitsunes" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Kitsunes</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-6" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Bestiais Filhos do Instinto Povos humanoides que possuem características de animais. Cada Bestial carrega características relacionadas ao seu animal ancestral. Status: 60 pontos para dividir entre Vida e Mana Atributos: +3 Agilidade e +2 Percepção Habilidade racial: Instinto Animal — escolha um animal ancestral e receba uma habilidade sensorial relacionada a ele Bônus: escolha uma característica física: garras, presas, chifres, cauda, audição aguçada ou visão aprimorada Especial: pode desenvolver uma habilidade baseada no animal escolhido">
+ <div class="flip-stage" id="race-face-7" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Filhos do Instinto</p><h3>Bestiais</h3><p class="race-description">Povos humanoides que possuem características de animais. Cada Bestial carrega características relacionadas ao seu animal ancestral.</p><ul class="race-stats"><li>Status: 60 pontos para dividir entre Vida e Mana</li><li>Atributos: +3 Agilidade e +2 Percepção</li><li>Habilidade racial: Instinto Animal — escolha um animal ancestral e receba uma habilidade sensorial relacionada a ele</li><li>Bônus: escolha uma característica física: garras, presas, chifres, cauda, audição aguçada ou visão aprimorada</li><li>Especial: pode desenvolver uma habilidade baseada no animal escolhido</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/bestiais.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/bestiais.png" alt="Ilustração de Bestiais" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Bestiais</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-7" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Orcs Guerreiros Incansáveis Uma raça conhecida por sua resistência, força e tradição guerreira. Status: 75 pontos para dividir entre Vida e Mana Atributos: +3 Força e +2 Resistência Habilidade racial: Brutalidade Orc — uma vez por combate, adiciona +1 dado ao dano de um ataque físico Bônus: resistência a efeitos físicos Especial: ao chegar a 0 de Vida, pode permanecer consciente por mais 1 turno uma vez por descanso">
+ <div class="flip-stage" id="race-face-8" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Guerreiros Incansáveis</p><h3>Orcs</h3><p class="race-description">Uma raça conhecida por sua resistência, força e tradição guerreira.</p><ul class="race-stats"><li>Status: 75 pontos para dividir entre Vida e Mana</li><li>Atributos: +3 Força e +2 Resistência</li><li>Habilidade racial: Brutalidade Orc — uma vez por combate, adiciona +1 dado ao dano de um ataque físico</li><li>Bônus: resistência a efeitos físicos</li><li>Especial: ao chegar a 0 de Vida, pode permanecer consciente por mais 1 turno uma vez por descanso</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/orcs.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/orcs.png" alt="Ilustração de Orcs" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Orcs</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-8" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Fadas Espíritos Encantados Seres pequenos conectados à magia natural. Apesar de seu corpo frágil, possuem grande potencial mágico. Status: 30 pontos para dividir entre Vida e Mana Atributos: +3 Intelecto e +2 Agilidade Habilidade racial: Pó Feérico — cria partículas mágicas capazes de iluminar, distrair ou revelar criaturas Bônus: +2 em testes relacionados à magia Especial: possui asas e pode voar">
+ <div class="flip-stage" id="race-face-9" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Espíritos Encantados</p><h3>Fadas</h3><p class="race-description">Seres pequenos conectados à magia natural. Apesar de seu corpo frágil, possuem grande potencial mágico.</p><ul class="race-stats"><li>Status: 30 pontos para dividir entre Vida e Mana</li><li>Atributos: +3 Intelecto e +2 Agilidade</li><li>Habilidade racial: Pó Feérico — cria partículas mágicas capazes de iluminar, distrair ou revelar criaturas</li><li>Bônus: +2 em testes relacionados à magia</li><li>Especial: possui asas e pode voar</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/fadas.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/fadas.png" alt="Ilustração de Fadas" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Fadas</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-9" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Tritões Filhos dos Oceanos Habitantes das profundezas que possuem uma ligação natural com o mar. Status: 55 pontos para dividir entre Vida e Mana Atributos: +3 Resistência e +2 Espírito Habilidade racial: Filhos do Mar — pode respirar debaixo d’água e nadar com grande velocidade Bônus: resistência a efeitos de pressão e água Especial: pode se comunicar com criaturas marinhas">
+ <div class="flip-stage" id="race-face-10" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Filhos dos Oceanos</p><h3>Tritões</h3><p class="race-description">Habitantes das profundezas que possuem uma ligação natural com o mar.</p><ul class="race-stats"><li>Status: 55 pontos para dividir entre Vida e Mana</li><li>Atributos: +3 Resistência e +2 Espírito</li><li>Habilidade racial: Filhos do Mar — pode respirar debaixo d’água e nadar com grande velocidade</li><li>Bônus: resistência a efeitos de pressão e água</li><li>Especial: pode se comunicar com criaturas marinhas</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/tritoes.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/tritoes.png" alt="Ilustração de Tritões" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Tritões</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-10" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Gigantes Herdeiros dos Titãs Uma raça ancestral que quase desapareceu. Seu tamanho e força são muito superiores aos das demais raças. Status: 90 pontos para dividir entre Vida e Mana Atributos: +5 Força Habilidade racial: Força Colossal — consegue carregar, empurrar e destruir objetos que outras raças não conseguiriam Bônus: +2 dano utilizando armas grandes Penalidade: -1 Agilidade Especial: seu tamanho pode variar de acordo com sua linhagem">
+ <div class="flip-stage" id="race-face-11" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Herdeiros dos Titãs</p><h3>Gigantes</h3><p class="race-description">Uma raça ancestral que quase desapareceu. Seu tamanho e força são muito superiores aos das demais raças.</p><ul class="race-stats"><li>Status: 90 pontos para dividir entre Vida e Mana</li><li>Atributos: +5 Força</li><li>Habilidade racial: Força Colossal — consegue carregar, empurrar e destruir objetos que outras raças não conseguiriam</li><li>Bônus: +2 dano utilizando armas grandes</li><li>Penalidade: -1 Agilidade</li><li>Especial: seu tamanho pode variar de acordo com sua linhagem</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/gigantes.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/gigantes.png" alt="Ilustração de Gigantes" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Gigantes</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-11" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Eidolons Almas Encarnadas Seres cuja existência está ligada ao mundo espiritual. Alguns nasceram como espíritos, enquanto outros retornaram à vida por meios desconhecidos. Status: 30 pontos para dividir entre Vida e Mana Atributos: +3 Espírito e +2 Agilidade Habilidade racial: Forma Etérea — pode atravessar pequenas superfícies durante alguns segundos Bônus: resistência a efeitos espirituais Especial: não precisa dormir da mesma forma que criaturas vivas">
+ <div class="flip-stage" id="race-face-12" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Almas Encarnadas</p><h3>Eidolons</h3><p class="race-description">Seres cuja existência está ligada ao mundo espiritual. Alguns nasceram como espíritos, enquanto outros retornaram à vida por meios desconhecidos.</p><ul class="race-stats"><li>Status: 30 pontos para dividir entre Vida e Mana</li><li>Atributos: +3 Espírito e +2 Agilidade</li><li>Habilidade racial: Forma Etérea — pode atravessar pequenas superfícies durante alguns segundos</li><li>Bônus: resistência a efeitos espirituais</li><li>Especial: não precisa dormir da mesma forma que criaturas vivas</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/eidolons.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/eidolons.png" alt="Ilustração de Eidolons" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Eidolons</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-12" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Quimeras Seres da Mistura Criaturas formadas pela combinação de diferentes espécies. Cada Quimera possui características únicas. Status: 60 pontos para dividir entre Vida e Mana Atributos: +2 em dois atributos à escolha Habilidade racial: Mutação — escolha uma característica animal ou monstruosa para incorporar ao corpo Bônus: escolha uma segunda característica física menor Especial: pode desenvolver novas mutações durante a campanha">
+ <div class="flip-stage" id="race-face-13" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Seres da Mistura</p><h3>Quimeras</h3><p class="race-description">Criaturas formadas pela combinação de diferentes espécies. Cada Quimera possui características únicas.</p><ul class="race-stats"><li>Status: 60 pontos para dividir entre Vida e Mana</li><li>Atributos: +2 em dois atributos à escolha</li><li>Habilidade racial: Mutação — escolha uma característica animal ou monstruosa para incorporar ao corpo</li><li>Bônus: escolha uma segunda característica física menor</li><li>Especial: pode desenvolver novas mutações durante a campanha</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/quimeras.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/quimeras.png" alt="Ilustração de Quimeras" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Quimeras</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-13" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Arcanos Corpos de Mana Seres cuja existência é parcialmente formada por energia mágica. Status: 25 pontos para Vida e 50 pontos para Mana Atributos: +4 Intelecto e +1 Espírito Habilidade racial: Corpo Arcano — pode converter parte de sua própria Mana em energia ofensiva Bônus: recupera Mana adicional durante descansos Fraqueza: possui menos Vida que a maioria das raças">
+ <div class="flip-stage" id="race-face-14" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Corpos de Mana</p><h3>Arcanos</h3><p class="race-description">Seres cuja existência é parcialmente formada por energia mágica.</p><ul class="race-stats"><li>Status: 25 pontos para Vida e 50 pontos para Mana</li><li>Atributos: +4 Intelecto e +1 Espírito</li><li>Habilidade racial: Corpo Arcano — pode converter parte de sua própria Mana em energia ofensiva</li><li>Bônus: recupera Mana adicional durante descansos</li><li>Fraqueza: possui menos Vida que a maioria das raças</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/arcanos.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/arcanos.png" alt="Ilustração de Arcanos" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Arcanos</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-14" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Cronianos Aqueles que Tocaram o Tempo Seres afetados por anomalias temporais. Alguns possuem lembranças de acontecimentos que ainda não aconteceram. Status: 45 pontos para dividir entre Vida e Mana Atributos: +3 Agilidade e +2 Intelecto Habilidade racial: Eco Temporal — uma vez por descanso, pode repetir uma ação simples realizada no turno anterior Bônus: +2 em testes de iniciativa Especial: efeitos que alteram sua passagem de tempo possuem duração reduzida">
+ <div class="flip-stage" id="race-face-15" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Aqueles que Tocaram o Tempo</p><h3>Cronianos</h3><p class="race-description">Seres afetados por anomalias temporais. Alguns possuem lembranças de acontecimentos que ainda não aconteceram.</p><ul class="race-stats"><li>Status: 45 pontos para dividir entre Vida e Mana</li><li>Atributos: +3 Agilidade e +2 Intelecto</li><li>Habilidade racial: Eco Temporal — uma vez por descanso, pode repetir uma ação simples realizada no turno anterior</li><li>Bônus: +2 em testes de iniciativa</li><li>Especial: efeitos que alteram sua passagem de tempo possuem duração reduzida</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/cronianos.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/cronianos.png" alt="Ilustração de Cronianos" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Cronianos</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-15" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Astralis Filhos das Estrelas Seres que carregam fragmentos de energia celestial em seus corpos. Pequenas marcas luminosas percorrem sua pele como constelações. Status: 45 pontos para dividir entre Vida e Mana Atributos: +3 Intelecto e +2 Espírito Habilidade racial: Poeira Estelar — manifesta pequenos fragmentos de energia celestial que podem iluminar ou causar dano mágico Bônus: resistência a dano mágico celestial Especial: suas marcas brilham mais intensamente conforme sua força aumenta">
+ <div class="flip-stage" id="race-face-16" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Filhos das Estrelas</p><h3>Astralis</h3><p class="race-description">Seres que carregam fragmentos de energia celestial em seus corpos. Pequenas marcas luminosas percorrem sua pele como constelações.</p><ul class="race-stats"><li>Status: 45 pontos para dividir entre Vida e Mana</li><li>Atributos: +3 Intelecto e +2 Espírito</li><li>Habilidade racial: Poeira Estelar — manifesta pequenos fragmentos de energia celestial que podem iluminar ou causar dano mágico</li><li>Bônus: resistência a dano mágico celestial</li><li>Especial: suas marcas brilham mais intensamente conforme sua força aumenta</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/astralis.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/astralis.png" alt="Ilustração de Astralis" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Astralis</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-16" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Revenantes Aqueles que Retornaram Seres que morreram e, por alguma razão, voltaram ao mundo dos vivos. Seus corpos carregam marcas relacionadas à própria morte. Status: 65 pontos para dividir entre Vida e Mana Atributos: +3 Resistência e +2 Espírito Habilidade racial: Além da Morte — resistência a efeitos de medo, morte e controle espiritual Bônus: não precisa comer ou respirar com a mesma frequência que seres vivos Especial: possui uma Marca da Morte, uma característica ligada à maneira como morreu">
+ <div class="flip-stage" id="race-face-17" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Aqueles que Retornaram</p><h3>Revenantes</h3><p class="race-description">Seres que morreram e, por alguma razão, voltaram ao mundo dos vivos. Seus corpos carregam marcas relacionadas à própria morte.</p><ul class="race-stats"><li>Status: 65 pontos para dividir entre Vida e Mana</li><li>Atributos: +3 Resistência e +2 Espírito</li><li>Habilidade racial: Além da Morte — resistência a efeitos de medo, morte e controle espiritual</li><li>Bônus: não precisa comer ou respirar com a mesma frequência que seres vivos</li><li>Especial: possui uma Marca da Morte, uma característica ligada à maneira como morreu</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/revenantes.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/revenantes.png" alt="Ilustração de Revenantes" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Revenantes</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-17" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Alados Filhos dos Céus Uma raça humanoide nascida com asas naturais. Diferente dos Serafins, sua origem não é necessariamente divina. Status: 50 pontos para dividir entre Vida e Mana Atributos: +3 Agilidade e +2 Percepção Habilidade racial: Voo Natural — pode voar utilizando suas asas Bônus: +2 em testes realizados enquanto estiver no ar Especial: suas asas podem desenvolver novas capacidades conforme a raça evolui">
+ <div class="flip-stage" id="race-face-18" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Filhos dos Céus</p><h3>Alados</h3><p class="race-description">Uma raça humanoide nascida com asas naturais. Diferente dos Serafins, sua origem não é necessariamente divina.</p><ul class="race-stats"><li>Status: 50 pontos para dividir entre Vida e Mana</li><li>Atributos: +3 Agilidade e +2 Percepção</li><li>Habilidade racial: Voo Natural — pode voar utilizando suas asas</li><li>Bônus: +2 em testes realizados enquanto estiver no ar</li><li>Especial: suas asas podem desenvolver novas capacidades conforme a raça evolui</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/alados.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/alados.png" alt="Ilustração de Alados" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Alados</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-18" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Nagas Filhos das Escamas Uma raça antiga de seres serpentinos, conhecidos por sua resistência, inteligência e domínio sobre venenos. Status: 60 pontos para dividir entre Vida e Mana Atributos: +3 Resistência e +2 Intelecto Habilidade racial: Veneno Natural — seus ataques naturais podem aplicar uma pequena quantidade de veneno Bônus: resistência a venenos Especial: consegue trocar parcialmente de pele, recuperando pequenos ferimentos após um descanso">
+ <div class="flip-stage" id="race-face-19" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Filhos das Escamas</p><h3>Nagas</h3><p class="race-description">Uma raça antiga de seres serpentinos, conhecidos por sua resistência, inteligência e domínio sobre venenos.</p><ul class="race-stats"><li>Status: 60 pontos para dividir entre Vida e Mana</li><li>Atributos: +3 Resistência e +2 Intelecto</li><li>Habilidade racial: Veneno Natural — seus ataques naturais podem aplicar uma pequena quantidade de veneno</li><li>Bônus: resistência a venenos</li><li>Especial: consegue trocar parcialmente de pele, recuperando pequenos ferimentos após um descanso</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/nagas.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/nagas.png" alt="Ilustração de Nagas" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Nagas</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-19" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article>
+<article class="race" data-search="Draconianos Sangue dos Dragões Antigos Diferentes dos Draconis, os Draconianos possuem sangue dracônico correndo diretamente em suas veias, tornando seus corpos mais próximos de uma criatura dracônica. Status: 65 pontos para dividir entre Vida e Mana Atributos: +3 Força e +2 Espírito Habilidade racial: Sopro Elemental — libera uma pequena rajada elemental causando 1d6 de dano Bônus: resistência ao elemento escolhido Especial: escolha entre escamas, chifres, garras, cauda ou olhos dracônicos">
+ <div class="flip-stage" id="race-face-20" data-flip-stage>
+  <div class="flip-inner">
+   <div class="flip-front" aria-hidden="false"><p class="race-role">Sangue dos Dragões Antigos</p><h3>Draconianos</h3><p class="race-description">Diferentes dos Draconis, os Draconianos possuem sangue dracônico correndo diretamente em suas veias, tornando seus corpos mais próximos de uma criatura dracônica.</p><ul class="race-stats"><li>Status: 65 pontos para dividir entre Vida e Mana</li><li>Atributos: +3 Força e +2 Espírito</li><li>Habilidade racial: Sopro Elemental — libera uma pequena rajada elemental causando 1d6 de dano</li><li>Bônus: resistência ao elemento escolhido</li><li>Especial: escolha entre escamas, chifres, garras, cauda ou olhos dracônicos</li></ul></div>
+   <div class="flip-back" aria-hidden="true"><div class="race-image"><img src="https://luk3eh.github.io/Varel/images/racas/draconianos.jpg" data-fallback="https://luk3eh.github.io/Varel/images/racas/draconianos.png" alt="Ilustração de Draconianos" loading="lazy" decoding="async"><span class="rune" aria-hidden="true">✧</span></div><div class="image-caption">Draconianos</div></div>
+  </div>
+ </div>
+ <button class="flip-btn" type="button" aria-controls="race-face-20" aria-pressed="false" data-flip>⟳ Ver ilustração</button>
+</article></div></section>
+<section id="classes"><div class="section-head"><div><p class="eyebrow">Livro IV · Os caminhos</p><h2>Classes</h2><p>Vinte caminhos possíveis, cada qual com sua arma inicial.</p></div><span class="badge-text">20 caminhos · Armas e habilidades</span></div><div class="class-grid"><article class="class-card"><b>Guerreiro</b><span>Espada longa</span><ul><li>Dano: 1d8 + FOR</li><li>Golpe Poderoso: +2 de dano em um ataque por turno</li></ul></article><article class="class-card"><b>Berserker</b><span>Machado grande</span><ul><li>Dano: 1d12 + FOR</li><li>Fúria: +2 Força por 2 turnos; depois fica 1 turno sem poder usar de novo</li></ul></article><article class="class-card"><b>Cavaleiro</b><span>Espada + escudo</span><ul><li>Dano: 1d8 + FOR</li><li>Defender: recebe +2 de Defesa até o próximo turno</li></ul></article><article class="class-card"><b>Espadachim</b><span>Katana</span><ul><li>Dano: 1d8 + FOR</li><li>Corte Rápido: após acertar, pode recuar 2m sem provocar ataque de oportunidade</li></ul></article><article class="class-card"><b>Ladino</b><span>2 adagas</span><ul><li>Dano: 1d6 + FOR</li><li>Ataque Furtivo: +1d4 de dano contra inimigo que não percebeu você</li></ul></article><article class="class-card"><b>Atirador</b><span>Arco curto</span><ul><li>Dano: 1d6 + AGI</li><li>Mira: se não se mover no turno, recebe +2 no próximo ataque</li></ul></article><article class="class-card"><b>Caçador</b><span>Arco + faca</span><ul><li>Dano: 1d6 + AGI</li><li>Marcar Presa: marca uma criatura e recebe +1 contra ela</li></ul></article><article class="class-card"><b>Monge</b><span>Bastão</span><ul><li>Dano: 1d6 + FOR</li><li>Golpe Desarmado: pode atacar com os punhos causando 1d4 + Força</li></ul></article><article class="class-card"><b>Paladino</b><span>Espada + escudo</span><ul><li>Dano: 1d8 + FOR</li><li>Luz Divina: cura 1d4 de um aliado próximo</li></ul></article><article class="class-card"><b>Clérigo</b><span>Maça</span><ul><li>Dano: 1d8 + FOR</li><li>Prece: concede +1 em um teste de um aliado</li></ul></article><article class="class-card"><b>Mago</b><span>Cajado</span><ul><li>Dano: 1d6 + FOR</li><li>Faísca Arcana: ataque mágico causando 1d6 + Intelecto</li></ul></article><article class="class-card"><b>Feiticeiro</b><span>Varinha</span><ul><li>Dano: 1d6 + INT</li><li>Magia Instintiva: reduz em 1 o custo da primeira magia do combate</li></ul></article><article class="class-card"><b>Bruxo</b><span>Adaga ritual</span><ul><li>Dano: 1d6 + FOR</li><li>Maldição Menor: o alvo recebe +1 de dano vindo de você por 3 turnos</li></ul></article><article class="class-card"><b>Invocador</b><span>Cajado</span><ul><li>Dano: 1d6 + FOR</li><li>Familiar: começa com uma pequena criatura companheira</li></ul></article><article class="class-card"><b>Alquimista</b><span>Adaga</span><ul><li>Dano: 1d6 + FOR</li><li>Poção Rápida: começa com 2 poções de cura 1d4</li></ul></article><article class="class-card"><b>Bardo</b><span>Rapieira</span><ul><li>Dano: 1d8 + FOR</li><li>Inspiração: concede +1d4 no próximo teste de um aliado</li></ul></article><article class="class-card"><b>Druida</b><span>Cajado</span><ul><li>Dano: 1d6 + FOR</li><li>Fala Selvagem: pode compreender e se comunicar com animais</li></ul></article><article class="class-card"><b>Necromante</b><span>Foice grande</span><ul><li>Dano: 1d12 + FOR</li><li>Toque Fúnebre: 1d4 de dano adicional contra criaturas feridas</li></ul></article><article class="class-card"><b>Arcanista</b><span>Cajado arcano</span><ul><li>Dano: 1d6 + FOR</li><li>Manipular Mana: altera uma propriedade pequena de uma magia</li></ul></article><article class="class-card"><b>Ceifador</b><span>Foice de guerra</span><ul><li>Dano: 1d12 + FOR</li><li>Último Suspiro: abaixo de 30% de Vida, recebe +2 de dano</li></ul></article></div></section>
+<section class="bottom"><div><p class="eyebrow">Sua jornada começa aqui</p><h2>Escreva sua própria crônica.</h2><p>Crie seu personagem no Grimório Digital Aetherion, com perícias e bônus automatizados.</p></div><a class="btn primary" href="https://luk3eh.github.io/Grimorio/">▣ Abrir Grimório ↗</a></section><footer class="footer">✧ CRÔNICAS DE VAREL · COMPÊNDIO DO AVENTUREIRO ✧</footer></div></main></div>
 <script>
-(function(){
-  var params = new URLSearchParams(window.location.search);
-  var theme = params.get('tema');
-  if(theme !== 'azul' && theme !== 'branco'){ theme = 'azul'; }
-
-  function applyTheme(t){
-    document.documentElement.setAttribute('data-theme', t);
-    document.querySelectorAll('.theme-btn').forEach(function(b){
-      b.classList.toggle('active', b.dataset.theme === t);
-    });
-    document.querySelectorAll('nav.tabs a, .hero .cards a').forEach(function(a){
-      var href = a.getAttribute('href');
-      if(!href) return;
-      var base = href.split('?')[0];
-      a.setAttribute('href', base + '?tema=' + t);
-    });
-  }
-
-  applyTheme(theme);
-
-  document.querySelectorAll('.theme-btn').forEach(function(btn){
-    btn.addEventListener('click', function(){ applyTheme(btn.dataset.theme); });
-  });
-})();
-</script>
-</body>
-</html>
+const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const search=document.querySelector('#raceSearch'),raceCards=[...document.querySelectorAll('.race')],counter=document.querySelector('#raceCount');search.addEventListener('input',()=>{const q=norm(search.value.trim());let n=0;for(const card of raceCards){card.hidden=!norm(card.dataset.search).includes(q);if(!card.hidden)n++}counter.textContent=n===1?'1 raça encontrada':n+' raças encontradas'});
+function imageFallback(img){if(!img.dataset.tried){img.dataset.tried='yes';img.src=img.dataset.fallback;}else img.hidden=true}document.querySelectorAll('.race-image img').forEach(img=>{img.addEventListener('error',()=>imageFallback(img));if(img.complete&&!img.naturalWidth)imageFallback(img)});
+function flip(card){const back=card.classList.toggle('is-flipped'),button=card.querySelector('[data-flip]');button.setAttribute('aria-pressed',String(back));button.textContent=back?'⟳ Ver informações':'⟳ Ver ilustração';card.querySelector('.flip-front').setAttribute('aria-hidden',String(back));card.querySelector('.flip-back').setAttribute('aria-hidden',String(!back))}
+for(const card of raceCards){card.querySelector('[data-flip]').addEventListener('click',()=>flip(card));card.querySelector('[data-flip-stage]').addEventListener('click',()=>{if(!window.getSelection()?.toString())flip(card)})}
+document.querySelectorAll('[data-open]').forEach(a=>a.addEventListener('click',()=>{const detail=document.getElementById(a.dataset.open);if(detail)detail.open=true}));
+const menu=document.querySelector('#menu'),button=document.querySelector('#menuButton');button.addEventListener('click',()=>{const open=menu.classList.toggle('open');button.setAttribute('aria-expanded',String(open))});
+const links=[...document.querySelectorAll('.nav a[href^="#"]')];const highlight=()=>{let hash=location.hash||'#inicio';if(hash==='#historia-completa')hash='#historia';if(hash==='#regras-completas')hash='#regras';links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')===hash))};links.forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');button.setAttribute('aria-expanded','false')}));window.addEventListener('hashchange',highlight);highlight();
+</script></body></html>
